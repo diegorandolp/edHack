@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard de Matemática{% endblock %}
+
+{% block content %}
+    <h1>Curso: Matemática</h1>
+    <p>Gestiona las tareas y revisa el progreso de los estudiantes.</p>
+
+    <a href="/crear_tarea" class="btn btn-primary">Crear Tarea</a>
+    <a href="/reporte" class="btn">Ver Reporte General</a>
+
+    <hr style="margin: 30px 0;">
+
+    <h2>Historial de Tareas</h2>
+
+    {% if tareas %}
+        {% for titulo, tarea in tareas %}
+            <div class="tarea-item {% if titulo == tarea_activa %}active-task{% endif %}">
+                <h3>
+                    {{ titulo }}
+                    {% if titulo == tarea_activa %}
+                        <span style="font-weight:normal; font-size: 0.8em; color: #2980b9;">(TAREA ACTIVA)</span>
+                    {% endif %}
+                </h3>
+                <p><strong>Fecha:</strong> {{ tarea.fecha_creacion.split('T')[0] }}</p>
+                <p><strong>Instrucciones:</strong> {{ tarea.instrucciones | truncate(150) }}</p>
+                <p><strong>Respuestas recibidas:</strong> {{ tarea.respuestas | length }} / 2</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>Aún no se han creado tareas para este curso.</p>
+    {% endif %}
+
+{% endblock %}

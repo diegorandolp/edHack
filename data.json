@@ -1,0 +1,72 @@
+{
+    "Matemática": {
+        "tareas": {
+            "graficos": {
+                "instrucciones": "interpreta xd",
+                "rubrica": "Criterio 1: a)\tElabora el gráfico más adecuado para representar la información de la tabla.   \r\n",
+                "fecha_creacion": "2025-11-15T15:18:19.358266",
+                "imagen_url": "http://127.0.0.1:8000/static/uploads/20251115151819_Screenshot from 2025-11-15 15-18-03.png",
+                "respuestas": {}
+            },
+            "graficos (2025-11-15)": {
+                "instrucciones": "interepreta",
+                "rubrica": "10 puntos",
+                "fecha_creacion": "2025-11-15T15:52:44.151435",
+                "imagen_url": null,
+                "respuestas": {
+                    "51947965332": {
+                        "nombre": "Diego Quispe",
+                        "nota": 0,
+                        "feedback": "¡Hola! Tu tarea era \"interpretar\" la consigna. Esto que enviaste es una evaluación generada por IA para otra persona, no es tu propia respuesta. Necesito ver tu trabajo original. Por favor, lee bien las instrucciones la próxima vez.",
+                        "respuesta_cruda": "¡Hola Marcelino Maita! Aquí está la revisión de tu tarea:\n\n**Tarea:** graficos (2025-11-15)\n**Nota:** 3/20\n**Comentario:** Hola, para poder evaluarte en matemáticas, es fundamental que expliques cómo llegaste a tu respuesta, no solo la opción final. Necesito ver tu razonamiento o tus cálculos. ¡Anímate a mostrarme cómo piensas la próxima vez!\n\n_Esta evaluación fue generada por IA 🤖 y será revisada por tu profesor._",
+                        "timestamp": "2025-11-15T15:53:16.529746"
+                    },
+                    "51972355676": {
+                        "nombre": "Marcelino Maita",
+                        "nota": 3,
+                        "feedback": "Hola, para poder evaluarte en matemáticas, es fundamental que expliques cómo llegaste a tu respuesta, no solo la opción final. Necesito ver tu razonamiento o tus cálculos. ¡Anímate a mostrarme cómo piensas la próxima vez!",
+                        "respuesta_cruda": "Es la a",
+                        "timestamp": "2025-11-15T15:53:04.932242"
+                    }
+                }
+            },
+            "gga": {
+                "instrucciones": "ctmr",
+                "rubrica": "10 points automatico",
+                "fecha_creacion": "2025-11-15T15:24:38.122967",
+                "imagen_url": null,
+                "respuestas": {}
+            },
+            "Graficos": {
+                "instrucciones": "Interpreta el grafico",
+                "rubrica": "10 puntos si interpreta bien",
+                "fecha_creacion": "2025-11-15T15:54:13.123190",
+                "imagen_url": "http://127.0.0.1:8000/static/uploads/20251115155413_Screenshot from 2025-11-15 15-18-03.png",
+                "respuestas": {}
+            },
+            "Redacción de un párrafo argumentativo sobre el uso de celulares en clase": {
+                "instrucciones": "Escribe un párrafo de 8 a 10 líneas donde des tu opinión sobre la siguiente pregunta:\r\n\r\n¿Crees que se debería permitir el uso de celulares en clase? ¿Por qué?",
+                "rubrica": "Rúbrica de lenguaje (0–4 puntos)\r\nCriterio\t4 – Excelente\t3 – Bueno\t2 – En proceso\t1 – Inicial\r\nClaridad de la idea principal\tLa idea principal es muy clara y se entiende desde la primera oración.\tLa idea principal es clara, aunque podría estar mejor destacada.\tLa idea principal se entiende parcialmente; hay confusión o cambios de tema.\tNo se entiende la idea principal o no responde a la pregunta.",
+                "fecha_creacion": "2025-11-15T15:58:53.072557",
+                "imagen_url": null,
+                "respuestas": {
+                    "51947965332": {
+                        "nombre": "Diego Quispe",
+                        "nota": 5,
+                        "feedback": "Hola, la tarea consistía en escribir tu opinión sobre el uso de celulares en clase. Lo que me has enviado es una evaluación generada por IA, no tu respuesta personal a la pregunta. Por favor, revisa bien las instrucciones y envíame tu párrafo con tu postura.",
+                        "respuesta_cruda": "¡Hola Marcelino Maita! Aquí está la revisión de tu tarea:\n\n**Tarea:** Redacción de un párrafo argumentativo sobre el uso de celulares en clase\n**Nota:** 10/20\n**Comentario:** Hola, tu idea principal es clara y respondes a la pregunta. Sin embargo, debías escribir un párrafo de 8 a 10 líneas, y solo escribiste una. Es importante seguir las instrucciones sobre la extensión y revisar la ortografía para desarrollar mejor tus ideas. ¡Sigue practicando!\n\n_Esta evaluación fue generada por IA 🤖 y será revisada por tu profesor._",
+                        "timestamp": "2025-11-15T16:00:22.077474"
+                    },
+                    "51972355676": {
+                        "nombre": "Marcelino Maita",
+                        "nota": 10,
+                        "feedback": "Hola, tu idea principal es clara y respondes a la pregunta. Sin embargo, debías escribir un párrafo de 8 a 10 líneas, y solo escribiste una. Es importante seguir las instrucciones sobre la extensión y revisar la ortografía para desarrollar mejor tus ideas. ¡Sigue practicando!",
+                        "respuesta_cruda": "Si deberia permktirse para aprender mas",
+                        "timestamp": "2025-11-15T16:00:03.337106"
+                    }
+                }
+            }
+        },
+        "tarea_activa": "Redacción de un párrafo argumentativo sobre el uso de celulares en clase"
+    }
+}

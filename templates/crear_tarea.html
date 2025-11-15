@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Crear Nueva Tarea{% endblock %}
+
+{% block content %}
+    <h1>Crear Nueva Tarea (Matemática)</h1>
+    <p>Al enviar, esta se convertirá en la <strong>tarea activa</strong> y se enviará por WhatsApp a los estudiantes.</p>
+
+    <form action="/crear_tarea" method="post" enctype="multipart/form-data">
+
+        <label for="titulo">Título de la Tarea:</label>
+        <input type="text" id="titulo" name="titulo" required>
+
+        <label for="instrucciones">Instrucciones:</label>
+        <textarea id="instrucciones" name="instrucciones" rows="5" required></textarea>
+
+        <label for="rubrica">Rúbrica / Criterios de Evaluación:</label>
+        <textarea id="rubrica" name="rubrica" rows="5" required placeholder="Ej: 10 puntos por procedimiento correcto, 5 puntos por orden, 5 puntos por respuesta final."></textarea>
+
+        <label for="imagen">Imagen de la Tarea (Opcional):</label>
+        <input type="file" id="imagen" name="imagen" accept="image/png, image/jpeg, image/gif">
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 20px;">Enviar Tarea a Estudiantes</button>
+    </form>
+{% endblock %}

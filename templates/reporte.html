@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Reporte de Notas - Matemática{% endblock %}
+
+{% block content %}
+    <h1>Reporte General de Matemática</h1>
+
+    {% if not reporte %}
+        <p>No hay tareas evaluadas para mostrar.</p>
+    {% else %}
+
+        {% for tarea in reporte %}
+            <div class="tarea-item" style="margin-bottom: 30px;">
+                <h2>Tarea: {{ tarea.titulo }}</h2>
+                <p><strong>Fecha:</strong> {{ tarea.fecha }}</p>
+                <p><strong>Instrucciones:</strong> {{ tarea.instrucciones }}</p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre Estudiante</th>
+                            <th>Celular</th>
+                            <th>Nota (0-20)</th>
+                            <th>Feedback (IA)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for r in tarea.respuestas %}
+                        <tr>
+                            <td>{{ r.nombre }}</td>
+                            <td>{{ r.phone }}</td>
+                            <td style="font-weight: bold; text-align: center;">{{ r.nota }}</td>
+                            <td>{{ r.feedback }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endfor %}
+
+    {% endif %}
+
+{% endblock %}
